@@ -1,4 +1,4 @@
-# Here's a prioritized roadmap for advancing the ECU Tuning Suite, balancing immediate needs with long-term vision:
+**Here's a prioritized roadmap for advancing the ECU Tuning Suite, balancing immediate needs with long-term vision:**
 
 ### **Immediate Next Steps (0-2 Weeks)**
 1. **Complete Core Engine**
@@ -7,11 +7,7 @@
    - [ ] Benchmark against WinOLS sample files
 
 2. **Rust-Swift Interop**
-   - [ ] Finalize `cbindgen` heade
-![images](https://github.com/user-attachments/assets/24bad4df-e4c9-49a2-84be-f25da5f6ee91)
-<img width="534" alt="winols_text_3d" src="https://github.com/user-attachments/assets/c20fb0ef-68c7-49fe-ae9c-94e77a0eeaa1" />
-![WinOLS program](https://github.com/user-attachments/assets/1cc9a50d-9042-4397-ba59-7980080df8bf)
-rs for all core structs
+   - [ ] Finalize `cbindgen` headers for all core structs
    - [ ] Implement memory safety wrappers in Swift:
      ```swift
      Defer { ecutil_free_buffer(ptr) } // Auto-free Rust allocations
@@ -111,4 +107,4 @@ gantt
 **Next Immediate Action**:  
 Focus on completing the `mapdetector` tests with real ECU samples (PR welcome for test binaries). The CLI should be able to replicate WinOLS' basic detection results before GUI integration begins.  
 
-This plan maintains the project's core philosophy: *"Native performance first, Windows parity second, innovation throughout."*# 
+This plan maintains the project's core philosophy: *"Native performance first, Windows parity second, innovation throughout."*
