@@ -175,7 +175,10 @@ fn detect_axis(data: &[u8], start: usize, len: usize) -> Option<Axis1D> {
 
 ## ✅ Summary
 
-Mac-OLS leverages pattern-based heuristics and fast Rust-based scanning to automatically identify tuning maps in raw ECU binaries. The detection system is modular, testable, and extensible—designed for accuracy and performance. Future enhancements will include ML-assisted detection, user-defined rules, and format-specific map profiles.
+### Mac-OLS leverages pattern-based heuristics and fast Rust-based scanning to automatically identify tuning maps in raw ECU binaries. The detection system is modular, testable, and extensible—designed for accuracy and performance. Future enhancements will include ML-assisted detection, user-defined rules, and format-specific map profiles.
 
 ---
 
+![images](https://github.com/user-attachments/assets/b19d4718-7c11-440c-89fa-a651c818565a)
+<img width="534" alt="winols_text_3d" src="https://github.com/user-attachments/assets/f0fff768-29ed-48ca-9e65-37f3806746fe" />
+![WinOLS program](https://github.com/user-attachments/assets/15a87a0f-b84e-4825-a039-e0263595f64d)
