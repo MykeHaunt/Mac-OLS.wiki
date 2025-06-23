@@ -1,5 +1,10 @@
 **Here's a prioritized roadmap for advancing the ECU Tuning Suite, balancing immediate needs with long-term vision:**
 
+![images](https://github.com/user-attachments/assets/916a2505-67cc-4385-8c71-cd9bac7f1e80)
+<img width="534" alt="winols_text_3d" src="https://github.com/user-attachments/assets/51390bb4-b93a-482b-ae71-476094d3c694" />
+![WinOLS program](https://github.com/user-attachments/assets/028c152f-f201-433d-a002-3ae05ccc55ac)
+
+
 ### **Immediate Next Steps (0-2 Weeks)**
 1. **Complete Core Engine**
    - [ ] Implement `mapdetector` heuristics (sliding window + statistical analysis)
